@@ -200,16 +200,21 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!productGrid) return;
     productGrid.innerHTML = '';
     const filtered = SITE_CONFIG.products.filter(p => {
-  if (currentFilter === 'Todos') {
-    // Cuando el filtro sea 'Todos', excluimos los elementos de tipo 'Acabados' (o 'Maderas')
-    return p.type !== 'Acabados'; 
-  }
-  // Si el usuario hizo clic en cualquier otra categoría o en el botón de acabados, filtra normal
-  return p.type === currentFilter;
-});
+      if (currentFilter === 'Todos') {
+        // Cuando el filtro sea 'Todos', excluimos los elementos de tipo 'Acabados'
+        return p.type !== 'Acabados'; 
+      }
+      return p.type === currentFilter;
+    });
     
     filtered.forEach(product => {
-      const subject = encodeURIComponent(`Cotización: ${product.name}`);
+      // 1. Definir el número de WhatsApp d
+      const telefonoWhatsApp = "573229135097"; 
+      
+      // 2. Armar el mensaje personalizado con el nombre del producto
+      const textoMensaje = `Hola Turing Carpintería, me interesa cotizar este proyecto del catálogo: ${product.name}. ¿Me pueden dar más información?`;
+      const mensajeUrl = encodeURIComponent(textoMensaje);
+
       const article = document.createElement('article');
       article.className = 'product-card';
       article.innerHTML = `
@@ -220,14 +225,17 @@ document.addEventListener('DOMContentLoaded', () => {
         <span class="product-type">${product.type}</span>
         <h3>${product.name}</h3>
         <p>${product.detail}</p>
-        <a href="mailto:${SITE_CONFIG.email}?subject=${subject}">
+        
+        
+        <a href="https://wa.me/${telefonoWhatsApp}?text=${mensajeUrl}" target="_blank" rel="noopener noreferrer">
           Cotizar proyecto
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg>
         </a>
       `;
       productGrid.appendChild(article);
     });
-  };
+};
+  
 
   renderFilters();
   renderProducts();
