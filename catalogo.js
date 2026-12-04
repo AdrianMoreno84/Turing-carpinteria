@@ -7,7 +7,7 @@ const SITE_CONFIG = {
       name: 'Cocina Integral Lineal: Eficiencia, orden y estilo en un solo frente',
       type: 'Cocinas',
       detail: 'La solución inteligente para apartamentos, estudios o espacios alargados donde cada centímetro cuenta. Concentra todas las zonas de trabajo —almacenamiento, lavado y cocción— en una sola pared, logrando un ambiente despejado, moderno y altamente funcional sin recargar la habitación.',
-      image: 'images/cocina-lineal.jpg',
+      image: 'images/cocina-lineal.webp',
       position: 'center 55%'
     },
     {
@@ -15,7 +15,7 @@ const SITE_CONFIG = {
       name: 'Cocina Integral en L: Amplitud, fluidez y diseño a tu medida',
       type: 'Cocinas',
       detail: 'La distribución perfecta para espacios amplios que buscan integrar la zona de preparación con el área social de forma abierta y ergonómica. Fabricamos tu cocina desde cero adaptándonos a las dimensiones exactas y al estilo arquitectónico de tu hogar.',
-      image: 'images/cocina-en-L.jpg',
+      image: 'images/cocina-en-L.webp',
       position: '25% 45%'
     },
     {
@@ -23,7 +23,7 @@ const SITE_CONFIG = {
       name: 'Cocina Integral con Isla o Barra: El punto de encuentro de tu hogar',
       type: 'Cocinas',
       detail: 'Convierte tu cocina en un espacio moderno, social y multifuncional. Ya sea con una isla central independiente o una barra americana integrada, este diseño crea una transición natural entre la zona de cocción y el área social, ganando superficie de trabajo y almacenamiento extra.',
-      image: 'images/Cocina-con-isla.png',
+      image: 'images/Cocina-con-isla.webp',
       position: '75% 60%'
     },
     {
@@ -31,7 +31,7 @@ const SITE_CONFIG = {
       name: 'Clóset independiente o ropero',
       type: 'Clósets',
       detail: 'Es un mueble completo con estructura propia que no va fijado a la pared, lo que permite moverlo de habitación o llevarlo en una mudanza.',
-      image: 'images/Closet-modular.png',
+      image: 'images/Closet-modular.webp',
       position: 'center 55%'
     }, 
     {
@@ -39,7 +39,7 @@ const SITE_CONFIG = {
       name: 'Clóset empotrado (a medida)',
       type: 'Clósets',
       detail: 'Se fabrica dentro de un hueco en la pared o de piso a techo para aprovechar cada centímetro sin dejar espacios muertos arriba o a los lados.',
-      image: 'images/Closet-empotrar.png',
+      image: 'images/Closet-empotrar.webp',
       position: '25% 45%'
     }, 
     {
@@ -47,7 +47,7 @@ const SITE_CONFIG = {
       name: 'Walk-in closet o vestidor',
       type: 'Clósets',
       detail: 'Es una habitación o zona dedicada exclusivamente al almacenamiento, generalmente abierta (sin puertas frontales), con estanterías, cajoneras e islas centrales.',
-      image: 'images/Closet-vestidor.jpg',
+      image: 'images/Closet-vestidor.webp',
       position: '75% 60%'
     },  
     {
@@ -55,7 +55,7 @@ const SITE_CONFIG = {
       name: 'Abatibles (con bisagras)',
       type: 'Puertas',
       detail: 'Puertas con bisagras laterales que abren hacia adentro o hacia afuera en entradas, habitaciones, patios.',
-      image: 'images/puertas-abatibles.png',
+      image: 'images/puertas-abatibles.webp',
       position: 'center 55%'
     }, 
    {
@@ -63,7 +63,7 @@ const SITE_CONFIG = {
       name: 'Corredizas (o barn doors)',
       type: 'Puertas',
       detail: 'Puertas suspendidas que se deslizan de forma horizontal y paralela a la pared mediante un riel y herrajes visibles en la parte superior, en lugar de abrirse con bisagras o empotrarse dentro del muro',
-      image: 'images/puertas-corredizas.png',
+      image: 'images/puertas-corredizas.webp',
       position: '25% 45%',
     }, 
     {
@@ -71,7 +71,7 @@ const SITE_CONFIG = {
       name: 'Pivotantes',
       type: 'Puertas',
       detail: 'Puerta que gira sobre un eje vertical (pivote) fijado en la parte superior y en el suelo o marco inferior, en lugar de usar bisagras laterales tradicionales.',
-      image: 'images/puerta-pivotante.png',
+      image: 'images/puerta-pivotante.webp',
       position: '75% 60%'
     }, 
     {
@@ -79,7 +79,7 @@ const SITE_CONFIG = {
       name: 'Muebles de baños',
       type: 'Muebles',
       detail: 'Piezas de mobiliario diseñadas específicamente para ambientes húmedos que sirven para guardar objetos, dar soporte a elementos como el lavamanos y aportar estilo al baño.',
-      image: 'images/muebles-de-baño.png',
+      image: 'images/muebles-de-baño.webp',
       position: 'center 55%'
     }, 
     {
@@ -87,7 +87,7 @@ const SITE_CONFIG = {
       name: 'Centro de entretenimiento',
       type: 'Muebles',
       detail: 'Pieza o conjunto modular diseñado para sostener un televisor y organizar aparatos multimedia, cables y objetos decorativos en la sala o zona de descanso',
-      image: 'images/centro-de-entretenimiento.png',
+      image: 'images/centro-de-entretenimiento.webp',
       position: '25% 45%'
     }, 
     {
@@ -111,7 +111,7 @@ const SITE_CONFIG = {
       name: 'Mesas de centro',
       type: 'Muebles',
       detail: 'Mueble bajo que se coloca en la sala o sala de estar —por lo general frente al sofá o sillones— para apoyar objetos cotidianos, servir bebidas o aperitivos y organizar el espacio.',
-      image: 'images/mesas-de-centro.png',
+      image: 'images/mesas-de-centro.webp',
       position: '25% 45%'
     }, 
     {
@@ -119,7 +119,7 @@ const SITE_CONFIG = {
       name: 'Cuarzo compacto (tipo Quarztone)',
       type: 'Mesones',
       detail: 'Muy popular en cocinas modernas por su acabado uniforme, poca porosidad y facilidad de limpieza. Resiste bien manchas y rayones, aunque conviene usar salvamanteles ante calor directo extremo.',
-      image: 'images/meson-quarztone.png',
+      image: 'images/meson-quarztone.webp',
       position: '75% 60%'
     }, 
     {
@@ -127,7 +127,7 @@ const SITE_CONFIG = {
       name: 'Piedra sinterizada (tipo Dekton)',
       type: 'Mesones',
       detail: 'De gama alta y aspecto arquitectónico. Soporta muy bien altas temperaturas, manchas, rayos UV y uso intensivo.',
-      image: 'images/meson-dekton.png',
+      image: 'images/meson-dekton.webp',
       position: 'center 55%'
     }, 
     {
@@ -135,7 +135,7 @@ const SITE_CONFIG = {
       name: 'Granito (piedra natural)',
       type: 'Mesones',
       detail: ' Clásico y duradero, con vetas únicas en cada pieza. Aguanta bien el calor y los golpes, pero suele requerir sellado periódico para evitar manchas.',
-      image: 'images/meson-granito.jpg',
+      image: 'images/meson-granito.webp',
       position: '25% 45%'
     },
     {
@@ -143,7 +143,7 @@ const SITE_CONFIG = {
       name: 'Mármol',
       type: 'Mesones',
       detail: ' Aporta un estilo elegante y luminoso, pero es más poroso y delicado frente a ácidos, manchas y rayones que el granito o el cuarzo. Requiere sellado y cuidados especiales para mantener su belleza.',
-      image: 'images/meson-marmol.png',
+      image: 'images/meson-marmol.webp',
       position: '75% 60%'
     },
     {
@@ -151,7 +151,7 @@ const SITE_CONFIG = {
       name: 'Roble',
       type: 'Acabados',
       detail: 'Color cálido, ideal para muebles, pisos y detalles arquitectónicos que buscan un estilo clásico y duradero.',
-      image: 'images/roble.png',
+      image: 'images/roble.webp',
       position: 'center 55%'
     },
   ]

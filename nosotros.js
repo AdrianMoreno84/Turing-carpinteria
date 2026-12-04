@@ -4,14 +4,14 @@ const TOOLS_CONFIG = [
     name: 'Sierra de Mesa',
     type: 'Corte',
     detail: 'Cortes limpios y escuadrados sin astillamiento en tableros de madera y aglomerados.',
-    image: 'images/Sierra-de-mesa.png'
+    image: 'images/Sierra-de-mesa.webp'
   },
   {
     number: '02',
     name: 'Enchapadora de Cantos',
     type: 'Acabado',
     detail: 'Aplicación profesional de cantos de PVC y chapa de madera con sellado térmico perfecto.',
-    image: 'images/Enchapadora.png'
+    image: 'images/Enchapadora.webp'
   },
   {
     number: '03',

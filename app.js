@@ -16,7 +16,7 @@ const SITE_CONFIG = {
       name: 'Cocina Integral Ébano',
       type: 'Cocinas',
       detail: 'Herrajes de cierre lento, iluminación LED cálida y superficies de alta resistencia.',
-      image: 'images/turing-cocina-marmol.png',
+      image: 'images/turing-cocina-marmol.webp',
       position: 'center 55%'
     },
     {
@@ -24,7 +24,7 @@ const SITE_CONFIG = {
       name: 'Vestier Arquitectónico',
       type: 'Clósets',
       detail: 'Distribución modular a medida con acabados texturizados y perfiles minimalistas.',
-      image: 'images/turing-cocina-marmol.png',
+      image: 'images/turing-cocina-marmol.webp',
       position: '25% 45%'
     },
     {
@@ -32,7 +32,7 @@ const SITE_CONFIG = {
       name: 'Estación Ejecutiva',
       type: 'Oficina',
       detail: 'Gestión oculta de cableado, tableros robustos y ergonomía para espacios modernos.',
-      image: 'images/turing-cocina-marmol.png',
+      image: 'images/turing-cocina-marmol.webp',
       position: '75% 60%'
     }
   ]
