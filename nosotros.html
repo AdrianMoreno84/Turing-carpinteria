@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiénes somos — Turing Carpintería</title>
+  <meta name="description" content="Conoce la historia, el equipo de trabajo y las herramientas de precisión detrás de Turing Carpintería." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="inicio" class="site-shell">
+    <!-- ENCABEZADO (Mantiene la misma navegación) -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Turing Carpintería, inicio">
+          <img src="images/turing-logo.png" alt="Turing — Carpintería y diseño en madera" class="brand-img-header" />
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navegación principal">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html" style="color: var(--gold);">Quiénes somos</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <a class="header-contact" href="https://wa.me/573229135097?text=Hola,%20me%20gustaría%20cotizar%20un%20proyecto%20con%20Turing%20Carpintería" target="_blank" rel="noopener noreferrer">
+          Hablemos
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú">
+          <svg id="icon-menu" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 8h16M4 16h16" />
+          </svg>
+          <svg id="icon-close" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <path d="m6 6 12 12M6 18 18 6" />
+          </svg>
+        </button>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Navegación móvil" hidden>
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html" style="color: var(--gold);">Quiénes somos</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </header>
+
+    <!-- MAIN / CONTENIDO DE NOSOTROS -->
+    <main class="hero" style="display: block; padding-top: 50px;">
+      <div style="max-width: 900px; margin: 0 auto; padding: 20px 0 60px;">
+        <div class="eyebrow" style="margin-bottom: 12px;">
+          <span></span> NUESTRA ESENCIA
+        </div>
+
+        <h1 style="font-family: var(--font-serif); font-size: clamp(38px, 5vw, 62px); font-weight: 400; margin-bottom: 22px; letter-spacing: -1px; text-align: left; white-space: normal;">
+          Carpintería <em>Turing.</em>
+        </h1>
+
+        <p class="hero-description-turing" style="max-width: 100%; font-size: 15px; line-height: 1.95; color: #b2b6a8; margin-bottom: 35px; text-align: justify;">
+          Turing Carpintería nace como un proyecto familiar impulsado por la pasión por el detalle y el trabajo bien hecho. Con más de 5 años de trayectoria en el mercado, nos hemos consolidado como especialistas en el diseño y fabricación de cocinas integrales y mobiliario arquitectónico a la medida.
+          Entendemos que renovar tu hogar es una inversión importante; por eso, respaldamos cada proyecto con un equipo humano altamente capacitado y protocolos estrictos de seguridad y calidad en cada fase: desde la toma de medidas y el corte de precisión en taller, hasta el montaje limpio y seguro en tu espacio. Más que fabricar muebles, construimos ambientes duraderos con el respaldo y la cercanía que solo una empresa familiar puede ofrecer.
+        </p>
+
+        <!-- Botón interactivo para abrir las herramientas (tipo modal) -->
+        <div style="margin-bottom: 45px;">
+          <button type="button" class="primary-button" id="open-tools-modal">
+            Conoce nuestras herramientas y tecnología
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+          </button>
+        </div>
+
+        <!-- Imagen del equipo de trabajo -->
+        <div class="image-frame" style="height: 450px; width: 100%;">
+          <!-- Reemplaza esta ruta con tu imagen real del equipo -->
+          <img class="hero-image" src="images/turing-cocina-marmol.png" alt="Equipo de trabajo de Turing Carpintería en el taller" />
+          <div class="image-shade"></div>
+          <div class="image-caption">
+            <span>PASIÓN Y OFICIO EN CADA CORTE</span>
+            <span>EQUIPO TURING</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- VENTANA MODAL DE HERRAMIENTAS Y TECNOLOGÍA -->
+    <dialog id="tools-dialog" class="content-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-inner">
+        <button type="button" class="dialog-close" id="dialog-close" aria-label="Cerrar ventana">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+        </button>
+
+        <div class="eyebrow">
+          <span></span> PRECISIÓN TÉCNICA
+        </div>
+
+        <h2 id="dialog-title" style="white-space: normal;">Herramientas que <em>garanticen perfección.</em></h2>
+        <p class="dialog-description">
+          La calidad de un gran mueble depende tanto de la maestría en el diseño como de la exactitud de los equipos con los que se fabrica.
+        </p>
+
+        <!-- Cuadrícula de herramientas -->
+        <div class="product-grid" style="margin-top: 30px;" id="tools-grid">
+          <!-- Las tarjetas se cargarán dinámicamente o puedes ponerlas directas aquí -->
+        </div>
+
+        <p class="catalog-footnote">
+          Tecnología de punta y maquinaria especializada para cortes milimétricos y ensambles perfectos.
+        </p>
+      </div>
+    </dialog>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto" class="site-footer">
+      <div class="footer-main">
+        <div class="footer-intro">
+          <a class="brand brand-footer" href="index.html" aria-label="Turing Carpintería, inicio">
+            <img src="images/turing-logo-footer.png" alt="Turing — Carpintería y diseño en madera" class="brand-img-footer" />
+          </a>
+          <div class="social-links">
+            <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noreferrer" aria-label="TikTok">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-contact">
+          <h2>TRANSFORMEMOS TU ESPACIO</h2>
+          <a class="email-link" href="mailto:contacto@turingcarpinteria.com">
+            <span>contacto@turingcarpinteria.com</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg>
+          </a>
+          <p>Una idea, un proyecto a medida o una cotización.<br />Nos encantará escucharte.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="current-year"></span> Turing Carpintería. Todos los derechos reservados.</span>
+        <span>DISEÑADO PARA PERDURAR <span class="footer-spark">✳</span></span>
+        <a href="#inicio">Volver arriba <span>↑</span></a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="nosotros.js"></script>
+</body>
+</html>
